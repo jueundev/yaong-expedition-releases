@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "packageName": "com.jueundev.yaongexpedition",
+  "versionCode": 5,
+  "versionName": "2.3.0",
+  "minSdk": 24,
+  "apk": {
+    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.3.0/yaong-expedition-v2.3.0.apk",
+    "sizeBytes": 53294971,
+    "sha256": "617ce7436b4eddbbbd48a6287c3d902f2aee2e80a773e0633de6af87d729322d",
+    "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
+  },
+  "notes": [
+    "동료 42명과 몬스터를 새 그림으로 바꿨어요",
+    "신화 셋만 고르면 덱이 짜여요",
+    "전투 화면과 로비를 정리했어요",
+    "가입하면 구름 저장, 쿠폰, 행사 선물",
+    "새 배경음악과 앱 아이콘"
+  ]
+}
