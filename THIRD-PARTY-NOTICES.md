@@ -1,7 +1,7 @@
 # 서드파티 고지
 
 게임 안의 그림(고양이, 몬스터, 배경, 풍경)과 글, 이름, 배경음악의 작곡과 편곡은 이 프로젝트에서 직접 만든 것입니다.
-효과음은 아래 CC0 음원을 다듬어 섞거나, 직접 쓴 짧은 악구를 사운드폰트로 연주해 만들었습니다. 지도의 자연 소리(새, 파도, 바람)는 녹음 없이 직접 합성했습니다.
+효과음은 아래 CC0 음원을 다듬어 섞거나, 직접 합성하거나, 직접 쓴 짧은 악구를 사운드폰트로 연주해 만들었습니다. 지도의 자연 소리(새, 파도, 바람)는 녹음 없이 직접 합성했습니다.
 아래 항목은 외부 저작물이며 각 라이선스를 따릅니다.
 앱 안에서는 처음 화면 **설정**의 **라이선스** 단추로 볼 수 있습니다(`assets/legal/notices.txt`, 글꼴 전문,
 Godot 라이선스). 엔진 안에 들어 있는 구성 요소(FreeType, Mbed TLS 등)의 저작권 표시와 라이선스
@@ -14,8 +14,8 @@ Godot 라이선스). 엔진 안에 들어 있는 구성 요소(FreeType, Mbed TL
 | pixelcore | 그림을 만들 때 쓴 렌더링 도구 (결과 PNG만 게임에 포함) | MIT |
 | Godot Engine 4.7.2 | 게임 엔진 | MIT (https://godotengine.org/license) |
 | GeneralUser GS 2.0.3 사운드폰트 (S. Christian Collins) | 배경음악과 음정이 있는 효과음의 악기 소리 (연주한 결과만 게임에 포함) | GeneralUser GS License v2.0 |
-| 100 CC0 SFX, 80 CC0 RPG SFX (rubberduck) | 타격, 칼, 슬라임, 종, 유리, 폭발 효과음 재료 | CC0 1.0 |
-| Interface Sounds, RPG Sounds, Digital SFX Set (Kenney) | 버튼, 놓기, 칼, 동전, 보석, 강화 효과음 재료 | CC0 1.0 |
+| 100 CC0 SFX, 80 CC0 RPG SFX (rubberduck) | 타격, 슬라임, 종, 유리, 폭발, 동전, 보석 효과음 재료 | CC0 1.0 |
+| Interface Sounds, Digital SFX Set (Kenney) | 버튼, 놓기, 강화 효과음 재료 | CC0 1.0 |
 | Meow (IgnasD) | 고양이 울음 | CC0 1.0 |
 | FluidSynth 2.6.4 | 사운드폰트를 연주한 제작 도구 (게임에 포함하지 않음) | LGPL 2.1 이상 |
 

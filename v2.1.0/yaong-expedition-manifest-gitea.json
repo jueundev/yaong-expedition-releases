@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "packageName": "com.jueundev.yaongexpedition",
+  "versionCode": 3,
+  "versionName": "2.1.0",
+  "minSdk": 24,
+  "apk": {
+    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.1.0/yaong-expedition-v2.1.0.apk",
+    "sizeBytes": 54605121,
+    "sha256": "b9303a5121957c7b04ed3068103258f685e85181ff67c6dff84005f056dc2799",
+    "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
+  }
+}

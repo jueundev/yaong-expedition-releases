@@ -6,7 +6,7 @@
 
 A portrait random defense game for Android: summon cats, merge them and craft mythic ones to hold off
 the monsters. The in-game text is Korean. This repository holds only the APK and these notes.
-36 cats, 3 maps, blessings and traits, a shop and relics. No purchases and no ads.
+42 cats, 4 maps, team bonuses, a boss rush, blessings and traits, a shop and relics. No purchases and no ads.
 
 ## Download
 
