@@ -10,7 +10,8 @@ Godot 라이선스). 엔진 안에 들어 있는 구성 요소(FreeType, Mbed TL
 
 | 항목 | 쓰인 곳 | 라이선스 |
 |---|---|---|
-| Galmuri 글꼴 | 게임 안 모든 글자 (`assets/fonts/`) | SIL Open Font License 1.1 (`assets/fonts/LICENSE.txt`) |
+| Jua 글꼴 (The Jua Project Authors) | 게임 안 글자 (`assets/fonts/Jua-Regular.ttf`) | SIL Open Font License 1.1 (`assets/fonts/OFL-Jua.txt`) |
+| Galmuri 글꼴 | Jua 에 없는 기호 (`assets/fonts/Galmuri11*.ttf`) | SIL Open Font License 1.1 (`assets/fonts/LICENSE.txt`) |
 | pixelfx | 스킬·타격 이펙트 시트 (`assets/fx/`) | MIT |
 | pixelcore | 배경과 풍경을 만들 때 쓴 렌더링 도구 (결과 PNG만 게임에 포함) | MIT |
 | Google Gemini (이미지·음악 생성) | 캐릭터·몬스터·아이콘 그림, 배경음악 (생성물만 게임에 포함) | Google 이용약관 |
