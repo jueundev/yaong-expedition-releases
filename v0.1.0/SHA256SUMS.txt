@@ -1,0 +1,5 @@
+4738a3283d5f058c36eef93f5881829453e9f62b0c46db82c5db5684a2bbd670  yaong-expedition-v0.1.0.apk
+bd514905ad95d4c742015bea8a1c185eeedcb018ca607e8f4490a36f60c39361  yaong-expedition-manifest.json
+2d7cdb817a3aab41f640fdeb2c037bfbb839550c11dbb29a80268c4dfa5fad39  yaong-expedition-manifest-gitea.json
+63a1600e213333f8be8b7118de5e78ce7e627b5f543c1e444d4f45e81a53f35c  THIRD-PARTY-NOTICES.md
+ec88be068b80317aff68b0ffa9dd4421e7cf121034f2b52084b783291f8263af  RELEASE-NOTES.md
