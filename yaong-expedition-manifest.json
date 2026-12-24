@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 1,
-  "versionName": "0.1.0",
+  "versionCode": 2,
+  "versionName": "2.0.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v0.1.0/yaong-expedition-v0.1.0.apk",
-    "sizeBytes": 38398116,
-    "sha256": "4738a3283d5f058c36eef93f5881829453e9f62b0c46db82c5db5684a2bbd670",
+    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.0.0/yaong-expedition-v2.0.0.apk",
+    "sizeBytes": 45940936,
+    "sha256": "084aad7bd60f586d19a864b4c89000697d4bc7248a5fa2af08d2708ecda2388b",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   }
 }
