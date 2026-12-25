@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 9,
-  "versionName": "2.7.0",
+  "versionCode": 10,
+  "versionName": "2.8.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.7.0/yaong-expedition-v2.7.0.apk",
-    "sizeBytes": 58183222,
-    "sha256": "607721d23d6992d015027617e51fe25022dea9438b95bf4cdc73f604c6db738b",
+    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.8.0/yaong-expedition-v2.8.0.apk",
+    "sizeBytes": 58195812,
+    "sha256": "bc25aa73267b761f8b05f18d5a8ef397536ae193d982058ea33e8e3b4a827e79",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "몬스터 11종과 보스 16종을 새로 그렸어요",
-    "화면·소리·조작을 바꾸는 설정 창",
-    "해상도와 프레임, 진동을 고를 수 있어요",
-    "앱 아이콘이 바뀌었어요",
-    "신화 알림이 사라지던 문제를 고쳤어요"
+    "친구와 함께 할 때 위에는 친구 판, 아래에는 내 판",
+    "친구 판의 동료와 몬스터가 실시간으로 움직여요",
+    "친구의 웨이브, 몬스터 수, 보스 체력과 말",
+    "친구가 나가면 내 판이 커지고 혼자 이어 가요",
+    "두 사람 모두 2.8.0 이어야 이어져요"
   ]
 }
