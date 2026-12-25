@@ -12,7 +12,6 @@ Godot 라이선스). 엔진 안에 들어 있는 구성 요소(FreeType, Mbed TL
 |---|---|---|
 | Jua 글꼴 (The Jua Project Authors) | 게임 안 글자 (`assets/fonts/Jua-Regular.ttf`) | SIL Open Font License 1.1 (`assets/fonts/OFL-Jua.txt`) |
 | Galmuri 글꼴 | Jua 에 없는 기호 (`assets/fonts/Galmuri11*.ttf`) | SIL Open Font License 1.1 (`assets/fonts/LICENSE.txt`) |
-| pixelfx | 스킬·타격 이펙트 시트 (`assets/fx/`) | MIT |
 | pixelcore | 배경과 풍경을 만들 때 쓴 렌더링 도구 (결과 PNG만 게임에 포함) | MIT |
 | Google Gemini (이미지·음악 생성) | 캐릭터·몬스터·아이콘 그림, 배경음악 (생성물만 게임에 포함) | Google 이용약관 |
 | Godot Engine 4.7.2 | 게임 엔진 | MIT (https://godotengine.org/license) |
@@ -29,33 +28,6 @@ CC0 음원은 모두 OpenGameArt.org 에서 받았습니다.
 라이선스는 음악 제작과 소프트웨어 프로젝트에 제한 없이 쓸 수 있다고 밝힙니다. 다만 제작자는
 일부 샘플의 원출처를 모두 확인하지는 못했다고 함께 적어 두었습니다. 상용 배포 전에는 이 점을
 다시 판단하세요. 원문: https://www.schristiancollins.com
-
-## pixelfx
-
-```
-MIT License
-
-Copyright (c) 2026 Patch
-Copyright (c) 2026 Hugo Duprez
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
 
 ## pixelcore
 
