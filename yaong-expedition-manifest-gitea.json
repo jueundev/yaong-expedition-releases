@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 14,
-  "versionName": "2.12.0",
+  "versionCode": 15,
+  "versionName": "2.13.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.12.0/yaong-expedition-v2.12.0.apk",
-    "sizeBytes": 58237062,
-    "sha256": "8f5ef0d52caeedffc7ffd125f5c30fa9abedbc57e4238c52e02a66a4deb7bc77",
+    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.13.0/yaong-expedition-v2.13.0.apk",
+    "sizeBytes": 56992647,
+    "sha256": "a1787aa16a9f05195040406f2e4f3de8a72d0c383ed301b7170f21e3dfd761b0",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "설정의 기타에서 처음부터 시작해요(기록은 보관)",
-    "새로 만난 동료에 빨간 점이 붙어요",
-    "동료를 모으는 업적이 생겼어요"
+    "전투 효과가 빛나는 입자로 바뀌었어요",
+    "동료마다 공격과 꼬리의 색이 달라요",
+    "큰 기술이 터질 때 더 화려해요"
   ]
 }
