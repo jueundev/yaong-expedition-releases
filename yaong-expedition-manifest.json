@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 12,
-  "versionName": "2.10.0",
+  "versionCode": 13,
+  "versionName": "2.11.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.10.0/yaong-expedition-v2.10.0.apk",
-    "sizeBytes": 58208239,
-    "sha256": "4303535c5e935ca1892f2e89be81a9c4dbde5c05e74b6740efe928d9e846df35",
+    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.11.0/yaong-expedition-v2.11.0.apk",
+    "sizeBytes": 58228870,
+    "sha256": "88b3a4929d262747b26598f45fecc20d41c6d2fd0460aac755dbd592df143c15",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "동료 42명이 저마다의 말을 해요",
-    "처음 화면의 동료를 누르면 말해요",
-    "대표 동료를 골라 처음 화면에 세워요",
-    "보스가 나올 때와 이겼을 때 한마디"
+    "반짝 구슬로 새 동료를 소환해요",
+    "하루 첫 1번 소환은 무료예요",
+    "30번 안에 신화가 한 번은 나와요",
+    "원정과 임무에서 구슬을 모아요"
   ]
 }
