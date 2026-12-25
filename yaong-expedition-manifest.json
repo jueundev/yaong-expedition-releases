@@ -2,20 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 10,
-  "versionName": "2.8.0",
+  "versionCode": 11,
+  "versionName": "2.9.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.8.0/yaong-expedition-v2.8.0.apk",
-    "sizeBytes": 58195812,
-    "sha256": "bc25aa73267b761f8b05f18d5a8ef397536ae193d982058ea33e8e3b4a827e79",
+    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.9.0/yaong-expedition-v2.9.0.apk",
+    "sizeBytes": 58199908,
+    "sha256": "9bf34834e621644be7e09ef8c233f2e351f622650452d67f00f9b0da0e3e8487",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "친구와 함께 할 때 위에는 친구 판, 아래에는 내 판",
-    "친구 판의 동료와 몬스터가 실시간으로 움직여요",
-    "친구의 웨이브, 몬스터 수, 보스 체력과 말",
-    "친구가 나가면 내 판이 커지고 혼자 이어 가요",
-    "두 사람 모두 2.8.0 이어야 이어져요"
+    "지면 한 번 이어서 하기, 하루 한 번은 무료",
+    "동료와 보물 카드의 레벨 위치를 고쳤어요",
+    "상점의 물건 카드를 키웠어요",
+    "선물 풍선 그림을 바꿨어요"
   ]
 }

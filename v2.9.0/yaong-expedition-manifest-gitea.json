@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "packageName": "com.jueundev.yaongexpedition",
+  "versionCode": 11,
+  "versionName": "2.9.0",
+  "minSdk": 24,
+  "apk": {
+    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.9.0/yaong-expedition-v2.9.0.apk",
+    "sizeBytes": 58199908,
+    "sha256": "9bf34834e621644be7e09ef8c233f2e351f622650452d67f00f9b0da0e3e8487",
+    "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
+  },
+  "notes": [
+    "지면 한 번 이어서 하기, 하루 한 번은 무료",
+    "동료와 보물 카드의 레벨 위치를 고쳤어요",
+    "상점의 물건 카드를 키웠어요",
+    "선물 풍선 그림을 바꿨어요"
+  ]
+}
