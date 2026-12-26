@@ -2,18 +2,17 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 22,
-  "versionName": "2.19.1",
+  "versionCode": 23,
+  "versionName": "2.20.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.19.1/yaong-expedition-v2.19.1.apk",
-    "sizeBytes": 61544533,
-    "sha256": "3a466898c3dc7f8588b3e85d551bb4369320a64a748eb2483857628fb9ee6d03",
+    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.20.0/yaong-expedition-v2.20.0.apk",
+    "sizeBytes": 61565309,
+    "sha256": "5d3cb6e1ca2e4e09eb5a995e7350df6e8bf1770d8caeef7c6658a1ace46d9cd0",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "강 건너기 소환이 끊기지 않아요",
-    "소환을 누르면 덜 기다려요",
-    "앱 아이콘이 꿀벌 기사로 바뀌었어요"
+    "운영자가 게임 안에서 쿠폰과 선물을 만들 수 있어요",
+    "계정 창의 칸이 자판에 가리지 않아요"
   ]
 }
