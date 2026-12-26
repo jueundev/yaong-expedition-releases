@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 24,
-  "versionName": "2.21.0",
+  "versionCode": 25,
+  "versionName": "2.22.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.21.0/yaong-expedition-v2.21.0.apk",
+    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.22.0/yaong-expedition-v2.22.0.apk",
     "sizeBytes": 61565309,
-    "sha256": "a7c538f3a305ce8906603cfc3b51c996a24fe4f34cab9172da769d4b71dcf11b",
+    "sha256": "cf3fd907b59f75e8f399a489812d2a7b4a19890ed4b2898a5cd5193eb287abc3",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "붐비는 전투에서 동료와 몬스터가 잘 보여요",
-    "큰 폭발과 검은 연기가 덜 겹쳐요"
+    "끝까지 키운 신화가 전투에서 초월해요",
+    "동료를 누르면 초월까지 남은 것이 보여요"
   ]
 }
