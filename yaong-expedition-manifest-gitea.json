@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 23,
-  "versionName": "2.20.0",
+  "versionCode": 24,
+  "versionName": "2.21.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.20.0/yaong-expedition-v2.20.0.apk",
+    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.21.0/yaong-expedition-v2.21.0.apk",
     "sizeBytes": 61565309,
-    "sha256": "5d3cb6e1ca2e4e09eb5a995e7350df6e8bf1770d8caeef7c6658a1ace46d9cd0",
+    "sha256": "a7c538f3a305ce8906603cfc3b51c996a24fe4f34cab9172da769d4b71dcf11b",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "운영자가 게임 안에서 쿠폰과 선물을 만들 수 있어요",
-    "계정 창의 칸이 자판에 가리지 않아요"
+    "붐비는 전투에서 동료와 몬스터가 잘 보여요",
+    "큰 폭발과 검은 연기가 덜 겹쳐요"
   ]
 }
