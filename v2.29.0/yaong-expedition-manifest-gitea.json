@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "packageName": "com.jueundev.yaongexpedition",
+  "versionCode": 32,
+  "versionName": "2.29.0",
+  "minSdk": 24,
+  "apk": {
+    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.29.0/yaong-expedition-v2.29.0.apk",
+    "sizeBytes": 67136071,
+    "sha256": "ecc524a83172c5da79d044d199b7b41f2ac446970a5e92848ad2acd1bd2ec054",
+    "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
+  },
+  "notes": [
+    "특별 떼를 다 잡으면 별사탕을 더 받아요",
+    "화난 보스와 회복하는 보스에게 빈틈이 생겼어요"
+  ]
+}
