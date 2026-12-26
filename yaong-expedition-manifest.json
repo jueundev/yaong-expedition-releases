@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 29,
-  "versionName": "2.26.0",
+  "versionCode": 30,
+  "versionName": "2.27.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.26.0/yaong-expedition-v2.26.0.apk",
+    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.27.0/yaong-expedition-v2.27.0.apk",
     "sizeBytes": 67131975,
-    "sha256": "e2a9c18a19ce32ddc3108b47d37a30fc78ae214eba4f90a6b74b02c124fef699",
+    "sha256": "adb83b667b4feed16855af7f6ebdc0d09a04d6bb2a6785c9bfcd343dad728488",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "다음이 보스나 특별 웨이브면 위쪽에 예고가 걸려요",
-    "예고를 누르면 대비법이 다시 떠요"
+    "동료 카드의 표시와 카드 수가 알아보기 쉬워졌어요",
+    "공략 단추, 결과 창, 소환 장면의 뜻이 또렷해졌어요"
   ]
 }
