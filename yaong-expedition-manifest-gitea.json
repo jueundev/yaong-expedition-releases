@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 19,
-  "versionName": "2.17.0",
+  "versionCode": 20,
+  "versionName": "2.18.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.17.0/yaong-expedition-v2.17.0.apk",
-    "sizeBytes": 59197121,
-    "sha256": "58818597c56530bcecdf15288329c583f5a9abc01a7f2c89447f4e513cc90d36",
+    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.18.0/yaong-expedition-v2.18.0.apk",
+    "sizeBytes": 61171797,
+    "sha256": "6b27bf1f3a8f6548c277800b2bae4ece734887bb1ac10f0aa9806c4fb9035362",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "전설과 신화 24명이 새 모습이에요",
-    "전투 배경과 발판을 새로 그렸어요",
-    "친구에게 동료와 응원을 보내요"
+    "덱이 없어지고 동료가 모두 나와요",
+    "강을 건너는 새 소환, 덤 동료까지",
+    "신화 여섯은 전설 없이 만들어요"
   ]
 }
