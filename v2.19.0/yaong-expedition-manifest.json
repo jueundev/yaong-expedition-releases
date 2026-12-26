@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "packageName": "com.jueundev.yaongexpedition",
+  "versionCode": 21,
+  "versionName": "2.19.0",
+  "minSdk": 24,
+  "apk": {
+    "url": "https://github.com/jueundev/yaong-expedition-releases/releases/download/v2.19.0/yaong-expedition-v2.19.0.apk",
+    "sizeBytes": 61175893,
+    "sha256": "55eb941bdff98f5d27170ba692bfa2571cf92fc80349736cd6d03ffa56bb13d3",
+    "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
+  },
+  "notes": [
+    "특성이 자리와 때를 맞추면 켜져요",
+    "끌다가 별이 뜨는 칸에 놓아 보세요",
+    "골라 둔 특성은 새 특성으로 바뀌었어요"
+  ]
+}
