@@ -1,7 +1,7 @@
 # 서드파티 고지
 
-캐릭터, 몬스터, 보스, 아이콘 그림은 Google Gemini 웹 앱의 이미지 생성으로 만든 뒤 잘라 다듬었습니다. 배경음악 7곡은 Google Gemini 웹 앱의 음악 생성(글 설명만 입력, 외부 음원·샘플 섞지 않음)으로 만들고 반복 지점과 음량만 다듬었습니다.
-배경과 풍경 그림, 글, 이름은 이 프로젝트에서 직접 만든 것입니다.
+캐릭터, 몬스터, 보스, 아이콘, 지역 배경의 원화는 Google Gemini 웹 앱의 이미지 생성으로 만든 뒤 잘라 다듬었습니다. 배경음악 7곡은 Google Gemini 웹 앱의 음악 생성(글 설명만 입력, 외부 음원·샘플 섞지 않음)으로 만들고 반복 지점과 음량만 다듬었습니다.
+배경에 얹는 판과 길, 글, 이름은 이 프로젝트에서 직접 만든 것입니다.
 효과음은 아래 CC0 음원을 다듬어 섞거나, 직접 합성하거나, 직접 쓴 짧은 악구를 사운드폰트로 연주해 만들었습니다. 지도의 자연 소리(새, 파도, 바람)는 녹음 없이 직접 합성했습니다.
 아래 항목은 외부 저작물이며 각 라이선스를 따릅니다.
 앱 안에서는 처음 화면 **설정**의 **라이선스** 단추로 볼 수 있습니다(`assets/legal/notices.txt`, 글꼴 전문,
@@ -12,8 +12,8 @@ Godot 라이선스). 엔진 안에 들어 있는 구성 요소(FreeType, Mbed TL
 |---|---|---|
 | Jua 글꼴 (The Jua Project Authors) | 게임 안 글자 (`assets/fonts/Jua-Regular.ttf`) | SIL Open Font License 1.1 (`assets/fonts/OFL-Jua.txt`) |
 | Galmuri 글꼴 | Jua 에 없는 기호 (`assets/fonts/Galmuri11*.ttf`) | SIL Open Font License 1.1 (`assets/fonts/LICENSE.txt`) |
-| pixelcore | 배경과 풍경을 만들 때 쓴 렌더링 도구 (결과 PNG만 게임에 포함) | MIT |
-| Google Gemini (이미지·음악 생성) | 캐릭터·몬스터·아이콘 그림, 배경음악 (생성물만 게임에 포함) | Google 이용약관 |
+| pixelcore | 2.3.0 까지의 배경을 그린 도구 | MIT |
+| Google Gemini (이미지·음악 생성) | 캐릭터, 몬스터, 아이콘, 지역 배경 그림과 배경음악 (생성물만 게임에 포함) | Google 이용약관 |
 | Godot Engine 4.7.2 | 게임 엔진 | MIT (https://godotengine.org/license) |
 | GeneralUser GS 2.0.3 사운드폰트 (S. Christian Collins) | 음정이 있는 효과음의 악기 소리 (연주한 결과만 게임에 포함) | GeneralUser GS License v2.0 |
 | 100 CC0 SFX, 80 CC0 RPG SFX (rubberduck) | 타격, 슬라임, 종, 유리, 폭발, 동전, 보석 효과음 재료 | CC0 1.0 |
