@@ -2,16 +2,17 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.jueundev.yaongexpedition",
-  "versionCode": 36,
-  "versionName": "2.33.0",
+  "versionCode": 37,
+  "versionName": "2.34.0",
   "minSdk": 24,
   "apk": {
-    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.33.0/yaong-expedition-v2.33.0.apk",
+    "url": "https://ilutoo.mooo.com/git/jueun/yaong-expedition-releases/releases/download/v2.34.0/yaong-expedition-v2.34.0.apk",
     "sizeBytes": 67140167,
-    "sha256": "072efffe29be491c36cfbfc0895571c1b3c2ac59bff38e5f0ff2a8f8e16e1437",
+    "sha256": "8018ec32d40cd5430bbe913d44c2a6a4894de5baf0c03fae74b9544082feae43",
     "signingCertificateSha256": "97fc5aac7af0662ac5b0160eaf5478b077f16edae4eabf8eb7d6c3f83b052a16"
   },
   "notes": [
-    "몬스터가 몰려도 동료가 덜 가려져요"
+    "동료를 눌러도 판이 가려지지 않게 설명 풍선을 아래로 내렸어요",
+    "모자란 재료와 잠긴 신화 그림이 더 잘 보여요"
   ]
 }
